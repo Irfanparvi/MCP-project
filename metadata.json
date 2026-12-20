@@ -1,0 +1,6 @@
+{
+  "name": "MediPlus Medicine Store",
+  "description": "AI-powered pharmacy assistant and MCP services directory connected directly to an n8n webhook agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
